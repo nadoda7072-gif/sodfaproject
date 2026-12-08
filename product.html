@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج - صدفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">صدفة</div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="category.html?type=jewelry">المتجر</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+        <div class="icons">
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- نافذة السلة -->
+    <div id="cartPopup" class="cart-popup">
+        <div class="cart-content">
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItemsList" style="margin-bottom: 15px; text-align: right; max-height: 250px; overflow-y: auto; padding-left: 10px;"></div>
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; margin-bottom: 20px; border-top: 2px solid #ddd; padding-top: 10px;">
+                <span>الإجمالي:</span>
+                <span id="cartTotal" style="color: #e91e63;">$0.00</span>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="btn" style="flex: 1; background: #555;" onclick="clearCart()">تفريغ السلة</button>
+                <button class="btn" style="flex: 1;" onclick="toggleCart()">متابعة التسوق</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="product-details">
+        <div class="product-image">
+            <img id="pImage" src="" alt="Product Image">
+        </div>
+        <div class="product-info">
+            <h1 id="pName">اسم المنتج</h1>
+            <p class="price" id="pPrice">$0.00</p>
+            <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+            <p class="description" id="productDesc">جاري تحميل الوصف...</p>
+            
+            <div class="options">
+                <label>اختر اللون:</label>
+                <select>
+                    <option>ذهبي</option>
+                    <option>فضي</option>
+                </select>
+                <label>اختر المقاس:</label>
+                <select>
+                    <option>Standard</option>
+                </select>
+            </div>
+
+            <button class="add-to-cart btn-large" id="addBtn">أضف إلى السلة</button>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

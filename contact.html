@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - صدفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">صدفة</div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="category.html?type=jewelry">المتجر</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html" class="active">اتصل بنا</a>
+        </nav>
+        <div class="icons">
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section style="padding: 50px 20px; max-width: 500px; margin: auto;">
+        <h1 style="color: #e91e63; margin-bottom: 20px; text-align: center;">تواصلي معنا</h1>
+        <p style="text-align: center; margin-bottom: 30px; color: #666;">يسعدنا استقبال استفساراتك واقتراحاتك.</p>
+        
+        <form style="display: flex; flex-direction: column; gap: 15px;">
+            <div>
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">الاسم:</label>
+                <input type="text" placeholder="اكتبي اسمك هنا" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+            </div>
+            <div>
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">البريد الإلكتروني:</label>
+                <input type="email" placeholder="example@email.com" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+            </div>
+            <div>
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">رسالتك:</label>
+                <textarea rows="4" placeholder="اكتبي رسالتك هنا..." style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;"></textarea>
+            </div>
+            <button type="button" class="btn" onclick="alert('تم إرسال رسالتك بنجاح! شكراً لتواصلك معنا.')">إرسال الرسالة</button>
+        </form>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

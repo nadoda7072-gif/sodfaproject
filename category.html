@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم - صدفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">صدفة</div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="category.html?type=jewelry">المتجر</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+        <div class="icons">
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- نافذة السلة -->
+    <div id="cartPopup" class="cart-popup">
+        <div class="cart-content">
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItemsList" style="margin-bottom: 15px; text-align: right; max-height: 250px; overflow-y: auto; padding-left: 10px;"></div>
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; margin-bottom: 20px; border-top: 2px solid #ddd; padding-top: 10px;">
+                <span>الإجمالي:</span>
+                <span id="cartTotal" style="color: #e91e63;">$0.00</span>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="btn" style="flex: 1; background: #555;" onclick="clearCart()">تفريغ السلة</button>
+                <button class="btn" style="flex: 1;" onclick="toggleCart()">متابعة التسوق</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="categories" style="margin-top: 50px; min-height: 50vh;">
+        <h2 id="categoryTitle">اسم القسم</h2>
+        <div class="product-grid" id="categoryProducts"></div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

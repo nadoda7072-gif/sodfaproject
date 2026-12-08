@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدفة - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header>
+        <div class="logo">صدفة</div>
+        <nav>
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="category.html?type=jewelry">المتجر</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+        </nav>
+        <div class="icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+            <!-- أيقونة السلة -->
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- نافذة السلة -->
+    <div id="cartPopup" class="cart-popup">
+        <div class="cart-content">
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <div id="cartItemsList" style="margin-bottom: 15px; text-align: right; max-height: 250px; overflow-y: auto; padding-left: 10px;"></div>
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; margin-bottom: 20px; border-top: 2px solid #ddd; padding-top: 10px;">
+                <span>الإجمالي:</span>
+                <span id="cartTotal" style="color: #e91e63;">$0.00</span>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="btn" style="flex: 1; background: #555;" onclick="clearCart()">تفريغ السلة</button>
+                <button class="btn" style="flex: 1;" onclick="toggleCart()">متابعة التسوق</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- البانر الرئيسي -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>أكملي إطلالتك<br>بأجمل الإكسسوارات</h1>
+            <p>تشكيلة مميزة من الحقائب، المجوهرات، والنظارات.</p>
+            <a href="#products" class="btn">تسوقي الآن <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+        <div class="hero-image">
+            <img src="1.jpg.jpeg" alt="Banner">
+        </div>
+    </section>
+
+    <!-- الأقسام -->
+    <section class="categories">
+        <h2>تسوقي حسب القسم</h2>
+        <div class="category-grid">
+            <a href="category.html?type=bags" class="category-card">
+                <img src="12.jpg.jpeg" alt="حقائب">
+                <p>حقائب</p>
+            </a>
+            <a href="category.html?type=jewelry" class="category-card">
+                <img src="3.jpg.jpeg" alt="مجوهرات">
+                <p>مجوهرات</p>
+            </a>
+            <a href="category.html?type=accessories" class="category-card">
+                <img src="6.jpg.jpeg" alt="إكسسوارات">
+                <p>إكسسوارات</p>
+            </a>
+            <a href="category.html?type=watches" class="category-card">
+                <img src="15.jpg.jpeg" alt="ساعات">
+                <p>ساعات</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- قسم عرض كل المنتجات -->
+    <section class="popular" id="products">
+        <div class="section-header">
+            <h2>كل المنتجات</h2>
+        </div>
+        
+        <!-- الجافاسكريبت هيملا المكان ده بالمنتجات -->
+        <div class="product-grid" id="allProductsGrid"></div>
+    </section>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="main.js"></script>
+</body>
+</html>
